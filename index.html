@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>cliQR | Fast Custom QR Code Generator</title>
+  <meta name="description" content="cliQR is a fast and stable QR code generator for valid HTTP/HTTPS URLs. Customize rounded styles, add a center logo, preview in real time, and download PNG." />
+  <meta name="keywords" content="cliQR, QR code generator, custom QR, rounded QR, logo QR, live QR preview, URL to QR, free QR code" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="cliQR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="cliQR | Fast Custom QR Code Generator" />
+  <meta property="og:description" content="Generate custom QR codes for URLs with live preview, rounded styles, logo support, and PNG download." />
+  <meta property="og:image" content="cliqr-favicon.svg" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="cliQR | Fast Custom QR Code Generator" />
+  <meta name="twitter:description" content="Create non-expiring custom QR codes with live preview and logo support." />
+  <link rel="icon" type="image/svg+xml" href="cliqr-favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="site">
+    <header class="topbar" aria-label="cliQR header">
+      <div class="brand-row">
+        <img class="brand-icon" src="cliqr-favicon.svg" alt="cliQR logo" />
+        <div>
+          <h1 id="main-title">cliQR</h1>
+          <p class="subtitle">Custom QR Code Generator</p>
+        </div>
+      </div>
+      <span class="pill">No Signup • Fast • Non-Expiring</span>
+    </header>
+
+    <section class="hero" aria-label="Product intro">
+      <h2>Create branded QR codes in seconds</h2>
+      <p>Paste your URL, customize module style and color, add a center logo, and download a production-ready PNG instantly.</p>
+    </section>
+
+    <div class="workspace" aria-label="Generator workspace">
+      <section class="app" aria-labelledby="generator-title">
+        <h3 id="generator-title" class="section-title">Generator</h3>
+
+        <label for="urlInput" class="label">Website URL</label>
+        <input id="urlInput" type="url" placeholder="https://example.com" autocomplete="off" />
+
+        <p id="message" class="message" aria-live="polite"></p>
+
+        <section id="customPanel" class="panel hidden" aria-label="QR style controls">
+          <div class="controls">
+            <div>
+              <label for="dotStyle" class="label">QR Style</label>
+              <select id="dotStyle">
+                <option value="square">Square</option>
+                <option value="rounded">Rounded</option>
+                <option value="classy">Classy</option>
+                <option value="classy-rounded">Classy Rounded</option>
+                <option value="extra-rounded">Extra Rounded</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="dotColor" class="label">Dot Color</label>
+              <input id="dotColor" type="color" value="#111827" />
+            </div>
+          </div>
+
+          <div class="controls controls-logo">
+            <div>
+              <label for="logoInput" class="label">Center Logo (optional)</label>
+              <input id="logoInput" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" />
+            </div>
+            <button id="removeLogoBtn" type="button" class="btn-secondary">Remove Logo</button>
+          </div>
+
+          <div class="controls controls-slider">
+            <div>
+              <label for="logoSize" class="label">Logo Size: <span id="logoSizeValue">20%</span></label>
+              <input id="logoSize" type="range" min="10" max="40" step="1" value="20" />
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="result" class="preview result hidden" aria-label="QR code result">
+        <h3 class="section-title">Live Preview</h3>
+        <div id="qrCanvas" class="qr-canvas" role="img" aria-label="Generated QR code preview"></div>
+        <button id="downloadBtn" type="button">Download PNG</button>
+      </section>
+    </div>
+
+    <section class="info" aria-label="About cliQR">
+      <h2>Why cliQR</h2>
+      <ul>
+        <li>Professional QR output with brand-safe customization</li>
+        <li>Real-time preview before download</li>
+        <li>Non-expiring QR content for permanent URL sharing</li>
+        <li>Simple workflow optimized for quick deployment</li>
+      </ul>
+
+      <h2>FAQs</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Does the QR code expire?</summary>
+          <p>No. The QR code contains your URL text, so the code itself does not expire.</p>
+        </details>
+        <details>
+          <summary>When can a QR stop working?</summary>
+          <p>A QR only stops working if the destination URL is changed, removed, or unavailable.</p>
+        </details>
+        <details>
+          <summary>Can I add and resize my brand logo?</summary>
+          <p>Yes. Upload a logo and adjust center size with the percentage slider in real time.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "cliQR",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Web",
+    "description": "A fast web app to generate non-expiring custom QR codes for valid URLs with live preview and logo support.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does cliQR create expiring QR codes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. cliQR creates QR codes that encode your URL, so the QR itself does not expire."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I add a center logo and adjust size?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Upload a logo and use the size slider to adjust it in real time."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://unpkg.com/qr-code-styling@1.9.2/lib/qr-code-styling.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

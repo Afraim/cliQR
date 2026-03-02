@@ -1,0 +1,319 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  color: #0f172a;
+  background: linear-gradient(180deg, #eef4ff 0%, #f8fafc 44%, #ffffff 100%);
+}
+
+.site {
+  width: min(1100px, 95vw);
+  margin: 20px auto 36px;
+  display: grid;
+  gap: 16px;
+}
+
+.topbar,
+.hero,
+.app,
+.preview,
+.info {
+  background: #ffffff;
+  border: 1px solid #dbe4f0;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.05);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.42rem;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  color: #475569;
+  font-size: 0.88rem;
+}
+
+.pill {
+  background: #ecf3ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.hero {
+  padding: 18px 20px;
+}
+
+.hero h2 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+}
+
+.hero p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.workspace {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1.15fr 0.85fr;
+}
+
+.app,
+.preview {
+  padding: 18px;
+}
+
+.section-title {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+input,
+select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.94rem;
+  background: #fff;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #bfdbfe;
+  border-color: #60a5fa;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #2563eb;
+  color: #fff;
+  transition: background 0.15s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.btn-secondary {
+  background: #334155;
+}
+
+.btn-secondary:hover {
+  background: #1e293b;
+}
+
+.panel {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f8fbff;
+  border: 1px solid #dbe7fb;
+  border-radius: 12px;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 120px;
+  gap: 10px;
+  margin-top: 8px;
+  align-items: end;
+}
+
+.controls-logo {
+  grid-template-columns: 1fr auto;
+}
+
+.controls-slider {
+  grid-template-columns: 1fr;
+}
+
+#dotColor {
+  height: 42px;
+  padding: 4px;
+}
+
+#logoSize {
+  accent-color: #2563eb;
+  padding: 0;
+}
+
+.message {
+  min-height: 1.2rem;
+  margin: 10px 0 0;
+  font-size: 0.88rem;
+  color: #475569;
+}
+
+.message.error {
+  color: #b91c1c;
+}
+
+.message.ok {
+  color: #166534;
+}
+
+.result {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+
+.qr-canvas {
+  width: 300px;
+  height: 300px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #dbe4f0;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.qr-canvas canvas,
+.qr-canvas img {
+  width: 100%;
+  height: 100%;
+}
+
+.info {
+  padding: 18px;
+}
+
+.info h2 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.info ul {
+  margin: 0 0 16px;
+  padding-left: 18px;
+  color: #334155;
+  line-height: 1.6;
+}
+
+.faq-list {
+  display: grid;
+  gap: 8px;
+}
+
+.faq-list details {
+  border: 1px solid #dbe4f0;
+  border-radius: 10px;
+  background: #fafcff;
+  padding: 0 12px;
+}
+
+.faq-list summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 700;
+  color: #1e293b;
+  padding: 12px 0;
+  position: relative;
+  padding-right: 20px;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  top: 11px;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.faq-list details[open] summary::after {
+  content: '−';
+}
+
+.faq-list details p {
+  margin: 0 0 12px;
+  color: #475569;
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 930px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .preview {
+    order: 2;
+  }
+}
+
+@media (max-width: 620px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .controls,
+  .controls-logo {
+    grid-template-columns: 1fr;
+  }
+
+  .qr-canvas {
+    width: min(76vw, 300px);
+    height: min(76vw, 300px);
+  }
+}
